@@ -73,7 +73,11 @@
       "scheduleItem": [
         {
           "time": "7:30",
-          "piece": "TBD"
+          "piece": "Saint-Saëns"
+        },
+        {
+          "time": "7:55",
+          "piece": "Zwilich"
         },
         {
           "time": "8:25",
@@ -81,7 +85,15 @@
         },
         {
           "time": "8:35",
-          "piece": "TBD"
+          "piece": "McKenzie"
+        },
+        {
+          "time": "8:55",
+          "piece": "O'Loughlin"
+        },
+        {
+          "time": "9:15",
+          "piece": "DiLorenzo - Toons"
         }
       ]
     },
