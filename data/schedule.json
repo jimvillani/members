@@ -104,7 +104,15 @@
       "scheduleItem": [
         {
           "time": "7:30",
-          "piece": "TBD"
+          "piece": "McKenzie (w/Narrator)"
+        },
+        {
+          "time": "7:55",
+          "piece": "Zwilich"
+        },
+        {
+          "time": "8:15",
+          "piece": "Krogstad"
         },
         {
           "time": "8:25",
@@ -112,7 +120,23 @@
         },
         {
           "time": "8:35",
-          "piece": "TBD"
+          "piece": "DiLorenzo - Toons"
+        },
+        {
+          "time": "8:45",
+          "piece": "DiLorenzo - Blast"
+        },
+        {
+          "time": "8:55",
+          "piece": "O'Loughlin"
+        },
+        {
+          "time": "9:05",
+          "piece": "Saint-Saëns"
+        },
+        {
+          "time": "9:25",
+          "piece": "Sleigh Ride / JBF"
         }
       ]
     },

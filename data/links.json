@@ -45,12 +45,11 @@
         "linkText": "26-27 Season Survey"
       },
       {
-        "url": "/files/recital-2026.png",
-        "linkText": "Recital Flyer (png)"
-      },
-      {
-        "url": "/files/recital-2026.pdf",
-        "linkText": "Recital Flyer (pdf)"
+        "url": "https://www.manassassymphony.org/files/flyer-20261212.png",
+        "linkText": "December Flyer (png)"
+      },{
+        "url": "https://www.manassassymphony.org/files/flyer-20261212.png",
+        "linkText": "December Flyer (pdf)"
       },
       {
         "url": "/files/voucher-20261212.png",
