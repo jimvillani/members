@@ -147,7 +147,19 @@
       "scheduleItem": [
         {
           "time": "7:30",
-          "piece": "TBD"
+          "piece": "Zwilich"
+        },
+        {
+          "time": "7:50",
+          "piece": "Saint-Saëns"
+        },
+        {
+          "time": "8:05",
+          "piece": "Krogstad"
+        },
+        {
+          "time": "8:15",
+          "piece": "O'Loughlin"
         },
         {
           "time": "8:25",
@@ -155,7 +167,23 @@
         },
         {
           "time": "8:35",
-          "piece": "TBD"
+          "piece": "McKenzie"
+        },
+        {
+          "time": "8:50",
+          "piece": "DiLorenzo - Toons"
+        },
+        {
+          "time": "9:05",
+          "piece": "DiLorenzo - Blast"
+        },
+        {
+          "time": "9:15",
+          "piece": "Sleigh Ride"
+        },
+        {
+          "time": "9:20",
+          "piece": "Jingle Bells Forever"
         }
       ]
     },
