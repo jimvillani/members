@@ -189,20 +189,12 @@
     },
     {
       "date": "December 09, 2026",
-      "time": "7:30 - 9:45 PM",
+      "time": "7:30 - 10:00 PM",
       "location": "Merchant Hall",
       "scheduleItem": [
         {
           "time": "7:30",
-          "piece": "TBD"
-        },
-        {
-          "time": "8:25",
-          "piece": "break"
-        },
-        {
-          "time": "8:35",
-          "piece": "TBD"
+          "piece": "Concert order"
         }
       ]
     },
@@ -248,6 +240,10 @@
           "piece": "Jingle Bells Forever"
         }
       ]
+    },
+    {
+      "date": "December 16-30, 2026",
+      "time": "No Rehearsal"
     }
   ]
 }
