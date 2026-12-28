@@ -1,165 +1,36 @@
 {
   "schedule": [
     {
-      "date": "October 28, 2026",
+      "date": "January 06, 2027",
       "time": "7:30 - 9:30 PM",
-      "location": "JFFRH",
+      "location": "Merchant Hall",
       "scheduleItem": [
         {
           "time": "7:30",
-          "piece": "Saint-Saëns"
-        },
-        {
-          "time": "7:50",
-          "piece": "O'Loughlin"
-        },
-        {
-          "time": "8:10",
-          "piece": "Krogstad"
-        },
-        {
-          "time": "8:25",
-          "piece": "break"
-        },
-        {
-          "time": "8:35",
-          "piece": "DiLorenzo (Blast)"
-        },
-        {
-          "time": "8:50",
-          "piece": "DiLorenzo (Toons)"
-        },
-        {
-          "time": "9:05",
-          "piece": "McKenzie"
-        }
-      ]
-    },
-    {
-      "date": "November 04, 2026",
-      "time": "7:30 - 9:30 PM",
-      "location": "JFFRH",
-      "scheduleItem": [
-        {
-          "time": "7:30",
-          "piece": "Saint-Saëns"
-        },
-        {
-          "time": "8:05",
-          "piece": "O'Loughlin"
-        },
-        {
-          "time": "8:20",
-          "piece": "break"
-        },
-        {
-          "time": "8:30",
-          "piece": "DiLorenzo - Toons"
-        },
-        {
-          "time": "8:50",
-          "piece": "O'Loughlin"
-        },
-        {
-          "time": "9:10",
-          "piece": "Krogstad"
-        }
-      ]
-    },
-    {
-      "date": "November 11, 2026",
-      "time": "7:30 - 9:30 PM",
-      "location": "JFFRH",
-      "scheduleItem": [
-        {
-          "time": "7:30",
-          "piece": "Saint-Saëns"
-        },
-        {
-          "time": "7:55",
-          "piece": "Zwilich"
-        },
-        {
-          "time": "8:25",
-          "piece": "break"
-        },
-        {
-          "time": "8:35",
-          "piece": "McKenzie"
-        },
-        {
-          "time": "8:55",
-          "piece": "O'Loughlin"
-        },
-        {
-          "time": "9:15",
-          "piece": "DiLorenzo - Toons"
-        }
-      ]
-    },
-    {
-      "date": "November 18, 2026",
-      "time": "7:30 - 9:30 PM",
-      "location": "JFFRH",
-      "scheduleItem": [
-        {
-          "time": "7:30",
-          "piece": "McKenzie (w/Narrator)"
-        },
-        {
-          "time": "7:55",
-          "piece": "Zwilich"
-        },
-        {
-          "time": "8:15",
-          "piece": "Krogstad"
-        },
-        {
-          "time": "8:25",
-          "piece": "break"
-        },
-        {
-          "time": "8:35",
-          "piece": "DiLorenzo - Toons"
-        },
-        {
-          "time": "8:45",
-          "piece": "DiLorenzo - Blast"
-        },
-        {
-          "time": "8:55",
-          "piece": "O'Loughlin"
-        },
-        {
-          "time": "9:05",
-          "piece": "Saint-Saëns"
-        },
-        {
-          "time": "9:25",
-          "piece": "Sleigh Ride / JBF"
-        }
-      ]
-    },
-    {
-      "date": "December 02, 2026",
-      "time": "7:30 - 9:30 PM",
-      "location": "JFFRH",
-      "scheduleItem": [
-        {
-          "time": "7:30",
-          "piece": "Zwilich"
+          "piece": "Dvořák"
         },
         {
           "time": "7:50",
           "piece": "Saint-Saëns"
         },
         {
-          "time": "8:05",
-          "piece": "Krogstad"
+          "time": "8:25",
+          "piece": "break"
         },
         {
-          "time": "8:15",
-          "piece": "O'Loughlin"
+          "time": "8:35",
+          "piece": "Taylor"
+        }
+      ]
+    },
+    {
+      "date": "January 13, 2027",
+      "time": "7:30 - 9:30 PM",
+      "location": "JFFRH",
+      "scheduleItem": [
+        {
+          "time": "7:30",
+          "piece": "TBD"
         },
         {
           "time": "8:25",
@@ -167,28 +38,137 @@
         },
         {
           "time": "8:35",
-          "piece": "McKenzie"
-        },
-        {
-          "time": "8:50",
-          "piece": "DiLorenzo - Toons"
-        },
-        {
-          "time": "9:05",
-          "piece": "DiLorenzo - Blast"
-        },
-        {
-          "time": "9:15",
-          "piece": "Sleigh Ride"
-        },
-        {
-          "time": "9:20",
-          "piece": "Jingle Bells Forever"
+          "piece": "TBD"
         }
       ]
     },
     {
-      "date": "December 09, 2026",
+      "date": "January 20, 2027",
+      "time": "7:30 - 9:30 PM",
+      "location": "JFFRH",
+      "scheduleItem": [
+        {
+          "time": "7:30",
+          "piece": "String Sectionals"
+        }
+      ]
+    },
+    {
+      "date": "January 27, 2027",
+      "time": "7:30 - 9:30 PM",
+      "location": "JFFRH",
+      "scheduleItem": [
+        {
+          "time": "7:30",
+          "piece": "TBD"
+        },
+        {
+          "time": "8:25",
+          "piece": "break"
+        },
+        {
+          "time": "8:35",
+          "piece": "TBD"
+        }
+      ]
+    },
+    {
+      "date": "February 03, 2027",
+      "time": "7:30 - 9:30 PM",
+      "location": "JFFRH",
+      "scheduleItem": [
+        {
+          "time": "7:30",
+          "piece": "TBD"
+        },
+        {
+          "time": "8:25",
+          "piece": "break"
+        },
+        {
+          "time": "8:35",
+          "piece": "TBD"
+        }
+      ]
+    },
+    {
+      "date": "February 10, 2027",
+      "time": "7:30 - 9:30 PM",
+      "location": "JFFRH",
+      "scheduleItem": [
+        {
+          "time": "7:30",
+          "piece": "TBD"
+        },
+        {
+          "time": "8:25",
+          "piece": "break"
+        },
+        {
+          "time": "8:35",
+          "piece": "TBD"
+        }
+      ]
+    },
+    {
+      "date": "February 17, 2027",
+      "time": "7:30 - 9:30 PM",
+      "location": "JFFRH",
+      "scheduleItem": [
+        {
+          "time": "7:30",
+          "piece": "TBD"
+        },
+        {
+          "time": "8:25",
+          "piece": "break"
+        },
+        {
+          "time": "8:35",
+          "piece": "TBD"
+        }
+      ]
+    },
+    {
+      "date": "February 24, 2027",
+      "time": "7:30 - 9:30 PM",
+      "location": "JFFRH",
+      "scheduleItem": [
+        {
+          "time": "7:30",
+          "piece": "TBD"
+        },
+        {
+          "time": "8:25",
+          "piece": "break"
+        },
+        {
+          "time": "8:35",
+          "piece": "TBD"
+        }
+      ]
+    },
+    {
+      "date": "March 03, 2027",
+      "time": "7:30 - 9:30 PM",
+      "location": "JFFRH",
+      "scheduleItem": [
+        {
+          "time": "7:30",
+          "piece": "TBD"
+        },
+        {
+          "time": "8:25",
+          "piece": "break"
+        },
+        {
+          "time": "8:35",
+          "piece": "TBD"
+        }
+      ]
+    },
+    {
+      "date": "March 05, 2027",
       "time": "7:30 - 10:00 PM",
       "location": "Merchant Hall",
       "scheduleItem": [
@@ -199,51 +179,23 @@
       ]
     },
     {
-      "date": "December 12, 2026",
-      "time": "3:30 PM (Concert)",
+      "date": "March 06, 2027",
+      "time": "7:30 PM (Concert)",
       "location": "Merchant Hall",
       "scheduleItem": [
         {
-          "composer": "Sean O'Loughlin",
-          "piece": "Christmas Canticles"
+          "composer": "Antonín Dvořák",
+          "piece": "Othello Overture, Op. 93"
         },
         {
           "composer": "Camille Saint-Saëns",
-          "piece": "Introduction and Rondo Capriccioso"
+          "piece": "Cello Concerto No. 1 in A Minor"
         },
         {
-          "composer": "Arr. Bob Krogstad",
-          "piece": "Christmas at the Movies"
-        },
-        {
-          "composer": "J. Scott McKenzie",
-          "piece": "Jack and the Beanstalk"
-        },
-        {
-          "composer": "Anthony DiLorenzo",
-          "piece": "Christmas Toons"
-        },
-        {
-          "composer": "Ellen Taaffe Zwilich",
-          "piece": "Peanuts Gallery"
-        },
-        {
-          "composer": "Leroy Anderson",
-          "piece": "Sleigh Ride"
-        },
-        {
-          "composer": "Anthony DiLorenzo",
-          "piece": "Christmas Blast"
-        },
-        {
-          "composer": "James L. Pierpont / John Philip Sousa / Robert W. Smith",
-          "piece": "Jingle Bells Forever"
+          "composer": "Deems Taylor",
+          "piece": "Through the Looking Glass"
         }
       ]
-    },
-    {
-      "date": "December 16-30, 2026",
-      "time": "No Rehearsal"
     }
   ]
 }
